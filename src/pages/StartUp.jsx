@@ -22,15 +22,16 @@ const StartUp = () => {
     localStorage.setItem("startupInput", value);
   };
 
-  const handleSubmit = () => {
-    setLoading(true);
+ const handleSubmit = () => {
+  setLoading(true);
 
-    localStorage.setItem("startupInput", textInput);
+  localStorage.setItem("startupInput", textInput);
 
-    setTimeout(() => {
-      setLoading(false);
-    }, 1000);
-  };
+  setTimeout(() => {
+    setLoading(false);
+    navigate("/home");
+  }, 1000);
+};
 
   const isButtonEnabled = textInput.trim().length > 0;
 
