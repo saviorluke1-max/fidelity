@@ -22,16 +22,19 @@ const StartUp = () => {
     localStorage.setItem("startupInput", value);
   };
 
- const handleSubmit = () => {
-  setLoading(true);
-
-  localStorage.setItem("startupInput", textInput);
-
-  setTimeout(() => {
-    setLoading(false);
-    navigate("/home");
-  }, 1000);
-};
+  const handleSubmit = () => {
+    setLoading(true);
+    // Save the final input to localStorage
+    localStorage.setItem("startupInput", textInput);
+      
+    // Simulate processing time
+    setTimeout(() => {
+      setLoading(false);
+      // You can add navigation logic here when integrated with your router
+      console.log("Navigating to login page...");
+      navigate("/home");
+    }, 1000);
+  };
 
   const isButtonEnabled = textInput.trim().length > 0;
 
