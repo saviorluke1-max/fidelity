@@ -6,16 +6,17 @@ import logo from "../assets/logo.png";
 const StartUp = () => {
   const [textInput, setTextInput] = useState("");
   const [loading, setLoading] = useState(false);
-  const navigate = useNavigate();
+    const navigate = useNavigate();
 
+  // Load saved input from localStorage on component mount
   useEffect(() => {
     const savedInput = localStorage.getItem("startupInput");
-
     if (savedInput) {
       setTextInput(savedInput);
     }
   }, []);
 
+  // Save to localStorage whenever input changes
   const handleInputChange = (e) => {
     const value = e.target.value;
     setTextInput(value);
