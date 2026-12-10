@@ -1,4 +1,4 @@
-const BASE_URL = "https://backend-omega-two-43.vercel.app";
+const BASE_URL = "";
 
 export default BASE_URL;
 
